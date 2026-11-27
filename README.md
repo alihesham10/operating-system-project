@@ -31,6 +31,9 @@ The implementation is organized into multiple classes, with each component handl
 
 Developed collaboratively as part of a university Computer Science and Engineering project.
 
+- Ali Hesham (https://github.com/alihesham10)
+- Ahmed Hesham(https://github.com/ahmedhesham06)
+
 
 ## Getting Started
 
